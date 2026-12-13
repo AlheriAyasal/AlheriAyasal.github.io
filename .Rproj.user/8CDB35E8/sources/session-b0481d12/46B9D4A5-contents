@@ -1,0 +1,24 @@
+---
+title: "Alheri Ayasal"
+about:
+  template: jolla
+  image: images/image 1.jpg
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/AlheriAyasal
+---
+
+*Graduate Student in Biomedical Engineering*\
+University of British Columbia
+
+## Education
+
+| Degree                      | Institution                    | Year |
+|-----------------------------|--------------------------------|------|
+| MEng Biomedical Engineering | University of British Columbia | 2026 |
+| BSc Biomedical Engineering  | Bells University of Technology | 2023 |
+
+## About Me
+
+Hello! I am a graduate student who loves to explore data anitd R.

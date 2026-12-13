@@ -1,0 +1,10 @@
+---
+title: "Project 1: R Package"
+---
+
+## Description
+I created a small R package that helps with data cleaning.
+
+::: {.callout-tip}
+This project taught me a lot about writing functions in R!
+:::

@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Alheri Ayasal"
+  favicon: images/image 2.jpg
+
+  navbar:
+    background: primary
+    search: true
+    left:
+      - href: index.qmd
+        text: Home
+        icon: house-door-fill
+      - sidebar:projects
+      - href: courses.qmd
+        text: Courses
+    right:
+      - href: https://github.com/AlheriAyasal
+        text: GitHub
+        icon: github
+
+  sidebar:
+    - id: projects
+      title: "My Projects"
+      style: docked
+      background: light
+      contents:
+        - projects/project1.qmd
+        - projects/project2.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+editor: visual

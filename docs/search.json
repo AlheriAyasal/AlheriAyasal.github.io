@@ -1,0 +1,84 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Alheri Ayasal",
+    "section": "",
+    "text": "Graduate Student in Biomedical Engineering\nUniversity of British Columbia"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Alheri Ayasal",
+    "section": "Education",
+    "text": "Education\n\n\n\nDegree\nInstitution\nYear\n\n\n\n\nMEng Biomedical Engineering\nUniversity of British Columbia\n2026\n\n\nBSc Biomedical Engineering\nBells University of Technology\n2023"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Alheri Ayasal",
+    "section": "About Me",
+    "text": "About Me\nHello! I am a graduate student who loves to explore data and R."
+  },
+  {
+    "objectID": "projects/project2.html",
+    "href": "projects/project2.html",
+    "title": "Project 2: Shiny App",
+    "section": "",
+    "text": "I created a Shiny dashboard for exploratory data analysis.\n\n\n\n\n\n\nTip\n\n\n\nThis was my first interactive web app!",
+    "crumbs": [
+      "Project 2: Shiny App"
+    ]
+  },
+  {
+    "objectID": "projects/project2.html#description",
+    "href": "projects/project2.html#description",
+    "title": "Project 2: Shiny App",
+    "section": "",
+    "text": "I created a Shiny dashboard for exploratory data analysis.\n\n\n\n\n\n\nTip\n\n\n\nThis was my first interactive web app!",
+    "crumbs": [
+      "Project 2: Shiny App"
+    ]
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Courses",
+    "section": "",
+    "text": "BMEG_V 456/556 – Clinical and Industrial Biomedical Engineering\nBMEG_V 591N – Topics in Biomedical Engineering - DATA FUNDAMENTLS\nSTAT_V 545A – Exploratory Data Analysis - DATA ANALYSIS I"
+  },
+  {
+    "objectID": "courses.html#current-courses-2026w1",
+    "href": "courses.html#current-courses-2026w1",
+    "title": "Courses",
+    "section": "",
+    "text": "BMEG_V 456/556 – Clinical and Industrial Biomedical Engineering\nBMEG_V 591N – Topics in Biomedical Engineering - DATA FUNDAMENTLS\nSTAT_V 545A – Exploratory Data Analysis - DATA ANALYSIS I"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "projects/project1.html",
+    "href": "projects/project1.html",
+    "title": "Project 1: R Package",
+    "section": "",
+    "text": "I created a small R package that helps with data cleaning.\n\n\n\n\n\n\nTip\n\n\n\nThis project taught me a lot about writing functions in R!",
+    "crumbs": [
+      "Project 1: R Package"
+    ]
+  },
+  {
+    "objectID": "projects/project1.html#description",
+    "href": "projects/project1.html#description",
+    "title": "Project 1: R Package",
+    "section": "",
+    "text": "I created a small R package that helps with data cleaning.\n\n\n\n\n\n\nTip\n\n\n\nThis project taught me a lot about writing functions in R!",
+    "crumbs": [
+      "Project 1: R Package"
+    ]
+  }
+]

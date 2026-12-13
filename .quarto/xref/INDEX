@@ -1,0 +1,29 @@
+{
+  "index.qmd": {
+    "index.html": "fc5d506b"
+  },
+  "about.qmd": {
+    "about.html": "f75e9605"
+  },
+  "courses.qmd": {
+    "courses.html": "9dc8db4c"
+  },
+  "Projects/project1.qmd": {
+    "project1.html": "5070ac07"
+  },
+  "Projects/project2.qmd": {
+    "project2.html": "08599076"
+  },
+  "docs/projects/project1.qmd": {
+    "project1.html": "b8257fd8"
+  },
+  "docs/projects/project2.qmd": {
+    "project2.html": "c53f1af0"
+  },
+  "projects/project2.qmd": {
+    "project2.html": "983f1e1b"
+  },
+  "projects/project1.qmd": {
+    "project1.html": "29df1831"
+  }
+}
